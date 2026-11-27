@@ -1,0 +1,4 @@
+interface:
+  display_name: "Longtail Yield"
+  short_description: "Find SEO pages worth building for an existing website."
+  default_prompt: "Use $longtail-yield to find the next SEO pages worth building for this live website."
