@@ -2,15 +2,15 @@
 
 Find the next SEO pages worth building for a site that’s already live.
 
-Longtail Yield is a Codex skill for founders, site operators, and SEO practitioners. Give it a site URL and it maps search opportunities to concrete page decisions. It can work from public evidence alone and use Google Search Console data when you provide an export or authorized access.
+Longtail Yield is a Codex skill for founders, site operators, and SEO practitioners. Give it a site URL and it maps search opportunities to concrete page decisions—accounting for your site's authority stage, real SERP winnability, marginal delivery cost, and verifiable product capability. It works from public evidence alone (including cold-start new sites) and uses Google Search Console data when you provide an export or authorized access.
 
 ## What you get
 
-- A prioritized backlog of page opportunities, grouped by the task the searcher wants to complete.
-- A recommendation for each group. Build a page, improve an existing URL, group variants, or keep the idea under observation.
-- A build brief for the strongest candidates with a proposed URL, title, H1, the task to deliver, an internal link, a conversion action, and a way to measure results.
+- A ranked recommendation table with the page and URL, primary and related keywords, monthly search volume for the target market (plus global volume when relevant), SERP winnability, the reason to act, and the intended conversion. Volume estimates include their source and date; missing values are labeled and synonyms are never double-counted.
+- A decision for each search group: build a page (capped to 1–3 high-conviction additions per round), improve an existing URL, group variants, hold under observation, or reject.
+- A build brief for the strongest candidates with a proposed URL, title, H1, the concrete workflow difference vs. existing pages, marginal cost tier, verifiable facts/samples (helpful for both organic conversion and AI search / GEO), an internal link, a conversion action, and acceptance + post-launch checks.
 
-Page decisions account for what the website can actually deliver. A spelling variation, a number, or a locale becomes a separate page only when the searcher needs a distinct result, workflow, or genuinely localized content.
+Page decisions account for what the website can actually deliver and afford. A spelling variation, file extension, number, or locale becomes a separate page only when the searcher needs a distinct result, workflow, or genuinely localized content—and AI/algorithmic quality claims must be tested on real hard samples before shipping a promise.
 
 ## Install in Codex
 
@@ -27,11 +27,11 @@ Find the next SEO pages worth building or improving for US English search.
 Use public evidence and include a brief for the strongest candidate.
 ```
 
-Search Console is optional. When you have it, include the relevant country, date range, and query-to-page data so the skill can see which existing URLs already earn impressions. The skill prepares research and page briefs. Publishing and site edits require a separate request.
+Search Console is optional. When you have it, include the relevant country, date range, and query-to-page data so the skill can see which existing URLs already earn impressions. The skill prepares research and page briefs. Publishing, paid keyword API calls, and site edits require separate approval.
 
 ## Real-site example
 
-The [Squoosh case study](examples/squoosh.md) compares a broad query that fits the homepage with a conversion task that merits a distinct page test. It includes dated evidence, a proposed workflow, and the checks that would decide whether to ship it.
+The [Squoosh case study](examples/squoosh.md) compares a broad query that fits the homepage with a conversion task that merits a distinct page test on a high-authority domain. It includes dated evidence, a live capability check, a proposed workflow, and the checks that would decide whether to ship it.
 
 ## Credits
 
