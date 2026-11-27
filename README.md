@@ -10,7 +10,7 @@ Longtail Yield is a Codex skill for founders, site operators, and SEO practition
 - A decision for each search group: build a page (capped to 1–3 high-conviction additions per round), improve an existing URL, group variants, hold under observation, or reject.
 - A build brief for the strongest candidates with a proposed URL, title, H1, the concrete workflow difference vs. existing pages, marginal cost tier, verifiable facts/samples (helpful for both organic conversion and AI search / GEO), an internal link, a conversion action, and acceptance + post-launch checks.
 
-Page decisions account for what the website can actually deliver and afford. A spelling variation, file extension, number, or locale becomes a separate page only when the searcher needs a distinct result, workflow, or genuinely localized content—and AI/algorithmic quality claims must be tested on real hard samples before shipping a promise.
+Page decisions account for what the website can actually deliver and afford. First check whether the homepage and flagship pages already capture top synonymous task wording in their Title/H1. Prioritize zero-new-feature pain-point pages (backed by soft SERP spots, live capability proof, and dedicated before/after samples) ahead of net-new feature modules. A spelling variation, file extension, number, or locale becomes a separate page only when the searcher needs a distinct result, workflow, or genuinely localized content—and AI/algorithmic quality claims must be tested on real hard samples before shipping a promise.
 
 ## Install in Codex
 
